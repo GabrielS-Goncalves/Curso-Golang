@@ -40,4 +40,15 @@ func main() {
 	fmt.Println("O tipo do str é:", reflect.TypeOf(str))
 	fmt.Println(str + "!")
 	fmt.Println("Quantidade de caracteres o str tem é:", len(str))
+
+	// String multiplo
+	var str2 string = `
+	Olá,
+	meu
+	nome
+	é
+	Gabriel
+	`
+	fmt.Println("O tamanho do str2 é:", len(str2))
+	fmt.Println(str2)
 }
